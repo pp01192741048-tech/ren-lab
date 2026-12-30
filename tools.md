@@ -10,3 +10,4 @@
 | obra/superpowers | 약 34만 | AI 스킬 모음 | 이미 사용 중 |
 | blader/humanizer | 약 8만 5천 | AI 티 나는 문장 다듬기 | 이미 사용 중 |
 | anthropics/skills | 약 21만 | 공식 스킬 모음 | 이미 사용 중 |
+| Editly (mifi/editly) | 5,690 (2026-12-29 확인) | 선언형 커맨드라인 영상 편집, 자막·전환·슬라이드쇼 | 후보 — 설치 전 코드·권한 확인 필요 |
